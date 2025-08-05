@@ -1,0 +1,21 @@
+From eedabeea0a7778685e7ab4d89de23b410971dc7e Mon Sep 17 00:00:00 2001
+From: akshithaavislavath <akshithavislavath66@gmail.com>
+Date: Tue, 29 Jul 2025 11:31:06 +0530
+Subject: [PATCH] first commit
+
+---
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+ create mode 100644 README.md
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..c55315a
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1,2 @@
++# StudentPortal
++#StudentPortal
+-- 
+2.50.1.windows.1
+
